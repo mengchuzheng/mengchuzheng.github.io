@@ -1,2 +1,55 @@
 # mengchuzheng.github.io
-Personal website
+
+[整页预览](#overview) · [首页](#about) · [研究](#research) · [经历](#experience) · [交互预览](#interactive)
+
+## Overview
+
+下面是网站草稿的整页截图。往下滚动可查看清晰大图，展开论文标题可阅读详情。点击[交互预览](#interactive)了解如何在 GitHub 里试用完整网站。
+
+![Mengchu Zheng 的个人主页，从 About 到 Research 和 Experience](.github/preview/overview.jpg)
+
+## About
+
+![桌面端首屏，有右上角导航、头像、简介和联系方式](.github/preview/about.jpg)
+
+## Research
+
+![预印本和 JMLR 论文，含静态方法示意图](.github/preview/research.jpg)
+
+<details>
+<summary>Perturbed Double Machine Learning · Preprint</summary>
+
+**When is a confidence interval too narrow?**
+
+Double machine learning uses predictions from auxiliary models to estimate a quantity of interest, such as a treatment effect. When those predictions improve too slowly with sample size, the usual confidence interval can miss the true value more often than its stated coverage suggests.
+
+We perturb the auxiliary models, filter the resulting estimates and take the union of the retained intervals. The paper establishes coverage guarantees for Lasso learners under conditions that allow slower convergence than standard double machine learning requires.
+
+[arXiv](https://arxiv.org/abs/2511.01222) · [PDF](https://arxiv.org/pdf/2511.01222) · [Replication code](https://github.com/mengchuzheng/DML-nonregular-inference)
+
+</details>
+
+<details>
+<summary>Robustness Against Weak or Invalid Instruments · JMLR</summary>
+
+**What can curvature tell us?**
+
+Suppose we want to estimate how education affects earnings. A variable that changes schooling can help us estimate this effect. But if it also affects earnings through another channel, the usual instrumental variable estimate can be misleading.
+
+Two-stage curvature identification uses machine learning to estimate the treatment response. When that response has a component outside the assumed class of violations, we can use it to identify the causal effect.
+
+[Journal](https://jmlr.org/papers/v27/24-0515.html) · [PDF](https://jmlr.org/papers/volume27/24-0515/24-0515.pdf) · [Replication code](https://github.com/zijguo/TSCI-Replication) · [R package](https://cran.r-project.org/package=TSCI)
+
+</details>
+
+## Experience
+
+![教育背景、R 软件包和会议报告](.github/preview/experience.jpg)
+
+## Interactive
+
+1. 打开 [GitHub Codespaces 的 site-design 分支](https://codespaces.new/mengchuzheng/mengchuzheng.github.io/tree/site-design?quickstart=1)，选择 **Create codespace** 或恢复已有环境。创建和使用环境会占用账号的计算和存储额度，超出免费额度可能产生费用。
+2. 配置完成后，网站会在端口 `8000` 启动。如果预览没有自动打开，到 **Ports** 面板找到 `8000`，确认可见性为 **Private**，点击地址旁的地球图标，在浏览器里打开。
+3. 试试右上角的导航、论文图片和 CV。按 Esc 可关闭详情。看完可到 [Codespaces 列表](https://github.com/codespaces) 选择 **Stop codespace** 停止计算。保留的环境仍会占用存储额度。
+
+GitHub Pages 无需开启。截图是这个版本的快照，网站文件在仓库根目录。
