@@ -36,8 +36,8 @@ nav a[aria-current]::after{content:"";position:absolute;left:0;right:0;bottom:-5
 h1{font-size:clamp(3.3rem,5.25vw,4.82rem);letter-spacing:-.055em;line-height:1.07}
 .role{font-size:clamp(1.1rem,1.6vw,1.32rem);margin-top:12px;letter-spacing:-.02em;color:var(--teal)}
 .advisors{margin-top:6px;font-size:1.04rem;color:var(--copy)}
-.advisors a,.package-link{color:var(--teal);text-decoration:underline;text-decoration-color:#a2c3bc;text-underline-offset:3px}
-.advisors a:hover,.package-link:hover{color:var(--accent);text-decoration-color:currentColor}
+.advisors a{color:var(--teal);text-decoration:underline;text-decoration-color:#a2c3bc;text-underline-offset:3px}
+.advisors a:hover{color:var(--accent);text-decoration-color:currentColor}
 .math{font-family:Georgia,serif;white-space:nowrap;font-size:1.09em}
 .math sup{font-size:.74em;line-height:0}
 .role span,.venue span{padding-inline:.17em}
@@ -82,6 +82,8 @@ dialog::backdrop{background:#10273888;backdrop-filter:blur(4px)}
 .sheet p+p{margin-top:8px}
 .sheet figure{margin:22px auto;max-width:480px}
 .sheet img{border-radius:9px}
+/* The frame in the Perturbed DML SVG scales with the chart. */
+.thumbnail[href="#perturbed-dml"],#perturbed-dml figure img{border-radius:2.5% / 4.25%}
 .sheet figcaption{font-size:.9rem;color:var(--sub);margin-top:.55rem}
 .journals p{margin:0;color:var(--ink)}
 .invited{margin-left:.4em;font-size:.85em;letter-spacing:.02em;color:#486e69}
@@ -129,7 +131,6 @@ dialog::backdrop{background:#10273888;backdrop-filter:blur(4px)}
   .paper,.entry{grid-template-columns:1fr;gap:21px;padding-block:26px}
   .paper h3{font-size:1.45rem}
   .thumbnail img{max-height:260px;object-fit:contain}
-  .thumbnail{background:#e7f0f4}
   .paper+.paper .thumbnail{background:#edf1e7}
   .entry{gap:12px}
   .entry h3{font-size:1.25rem}

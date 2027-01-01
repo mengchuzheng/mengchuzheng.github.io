@@ -29,7 +29,9 @@ We propose Perturbed Double Machine Learning (DML), a method that repeatedly int
 
 We show that this approach can provide valid inference even when the underlying models learn too slowly for conventional methods to work. We establish theoretical guarantees for high-dimensional linear models and demonstrate substantial improvements in coverage across a range of machine learning methods in simulations.
 
-![Illustrative nuisance rates compared with the quarter-rate benchmark](assets/rates.svg)
+![The standard DML interval misses the dashed line marking the true effect. After excluding the two estimates marked with crosses, the combined interval covers the true effect in this example.](assets/rates.svg)
+
+When machine learning models are difficult to estimate accurately, conventional confidence intervals may miss the true effect. Perturbed DML repeatedly refits the models with added noise, filters out extreme estimates, and combines the remaining intervals to provide more reliable inference.
 
 [arXiv](https://arxiv.org/abs/2511.01222) · [PDF](https://arxiv.org/pdf/2511.01222) · [Replication code](https://github.com/mengchuzheng/DML-nonregular-inference)
 
@@ -66,4 +68,4 @@ Revisiting a classic study of education and earnings, we estimate that an additi
 2. 配置完成后，网站会在端口 `8000` 启动。如果预览没有自动打开，到 **Ports** 面板找到 `8000`，确认可见性为 **Private**，点击地址旁的地球图标，在浏览器里打开。
 3. 右上角的 CV 在新标签页打开 PDF。点论文图片或标题可查看详情，按 Esc 关闭。点 Experience 下的 Five courses 可展开课程列表。看完可到 [Codespaces 列表](https://github.com/codespaces) 选择 **Stop codespace** 停止计算。保留的环境仍会占用存储额度。
 
-GitHub Pages 无需开启。截图是这个版本的快照，网站文件在仓库根目录。
+GitHub Pages 无需开启。上方是静态排版预览，网站文件在仓库根目录。

@@ -53,7 +53,7 @@
   <section id="research" aria-labelledby="research-title">
     <h2 id="research-title">Research</h2>
     <article class="paper" aria-labelledby="dml-title">
-      <a href="#perturbed-dml" class="thumbnail" aria-label="Explore Perturbed Double Machine Learning" aria-haspopup="dialog"><img src="assets/rates.svg" width="540" height="318" alt="Nuisance errors shrinking more slowly and more quickly than the usual quarter-rate benchmark"></a>
+      <a href="#perturbed-dml" class="thumbnail" aria-label="Explore Perturbed Double Machine Learning" aria-haspopup="dialog"><img src="assets/rates.svg" width="540" height="318" alt="Standard DML and Perturbed DML confidence intervals compared with the true treatment effect"></a>
       <div>
         <p class="venue">Preprint <span>·</span> Updated February 2026</p>
         <h3 id="dml-title"><a href="#perturbed-dml" aria-haspopup="dialog">Perturbed Double Machine Learning: Nonstandard Inference Beyond the Parametric Length</a></h3>
@@ -94,7 +94,7 @@
       <p>Department of Statistics · Fall 2023–Fall 2025</p>
     </div></div>
     <div class="entry"><h3>Software</h3><div>
-      <h4><a class="package-link" href="https://cran.r-project.org/package=TSCI">TSCI for R</a></h4>
+      <h4><a href="https://cran.r-project.org/package=TSCI">TSCI for R</a></h4>
       <p>Co-author of an R package for causal inference with potentially invalid instruments.</p>
     </div></div>
     <div class="entry"><h3>Selected talks</h3><div class="talks">
@@ -133,7 +133,10 @@
     <p>Even as machine learning models become more accurate with more data, conventional confidence intervals can shrink faster than the bias these models introduce into the treatment effect estimate.</p>
     <p>We propose Perturbed Double Machine Learning (DML), a method that repeatedly introduces random perturbations into the model-fitting process and combines the resulting confidence intervals after filtering out extreme estimates.</p>
     <p>We show that this approach can provide valid inference even when the underlying models learn too slowly for conventional methods to work. We establish theoretical guarantees for high-dimensional linear models and demonstrate substantial improvements in coverage across a range of machine learning methods in simulations.</p>
-    <figure><img src="assets/rates.svg" width="540" height="318" alt="Teal shows a slower decrease in nuisance error than the dashed quarter-rate curve. Blue shows a faster decrease."><figcaption>Illustrative convergence rates. Nuisance errors shrink faster than the dashed <span class="math"><i>n</i><sup>−1/4</sup></span> benchmark in blue and more slowly in teal. Perturbed DML allows for the slower rates under the conditions in the paper.</figcaption></figure>
+    <figure>
+      <img src="assets/rates.svg" width="540" height="318" alt="The standard DML interval misses the dashed line marking the true effect. After excluding the two estimates marked with crosses, the combined interval covers the true effect in this example.">
+      <figcaption>When machine learning models are difficult to estimate accurately, conventional confidence intervals may miss the true effect. Perturbed DML repeatedly refits the models with added noise, filters out extreme estimates, and combines the remaining intervals to provide more reliable inference.</figcaption>
+    </figure>
   </div>
 </dialog>
 <dialog id="tsci" aria-labelledby="tsci-detail">
