@@ -80,7 +80,16 @@ dialog::backdrop{background:#10273888;backdrop-filter:blur(4px)}
 .sheet figure{margin:22px auto;max-width:480px}
 .sheet img{border-radius:9px}
 .sheet figcaption{font-size:.9rem;color:var(--sub);margin-top:.55rem}
-#cv .sheet a{text-decoration:underline;text-decoration-color:#8ba39f;color:var(--teal)}
+.journals p{margin:0;color:var(--ink)}
+.invited{margin-left:.4em;font-size:.85em;letter-spacing:.02em;color:var(--accent)}
+.courses{margin-top:.3em;color:var(--sub)}
+.courses summary{color:var(--teal);cursor:pointer;width:fit-content}
+.courses summary:hover{color:var(--accent);text-decoration:underline;text-underline-offset:.24em}
+.courses summary:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.courses ul{margin:10px 0 0;padding:0;list-style:none;font-size:.94rem}
+.courses li{padding:7px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:.7em}
+.courses li span:last-child{white-space:nowrap}
+@media(max-width:540px){.courses li{display:grid;gap:.12em}.courses li span:last-child{font-size:.9em;color:var(--teal)}}
 @media(max-width:960px){
   .wrap{width:90vw}
   #about{grid-template-columns:1.68fr 1fr;gap:20px;padding-block:48px}

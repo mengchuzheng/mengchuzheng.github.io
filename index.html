@@ -26,7 +26,7 @@
       <a href="#about" aria-current="location">About</a>
       <a href="#research">Research</a>
       <a href="#experience">Experience</a>
-      <a class="cv" href="#cv" aria-haspopup="dialog" aria-label="View short CV"><svg class="icon"><use href="#doc"/></svg>CV</a>
+      <a class="cv" id="cv" href="assets/Mengchu-Zheng-CV.pdf" type="application/pdf" target="_blank" rel="noopener" aria-label="View academic CV (PDF, opens in a new tab)"><svg class="icon"><use href="#doc"/></svg>CV</a>
     </nav>
   </div>
 </header>
@@ -38,7 +38,7 @@
       <p class="advisors">Co-advisors: <a href="https://zijguo.github.io/">Zijian Guo</a> and <a href="https://www.matteobonvini.com/">Matteo Bonvini</a></p>
       <p class="bio">I develop methods for causal inference with machine learning. I study how to estimate treatment effects from observational data and quantify uncertainty when predictions are imperfect or key assumptions may fail.</p>
       <div class="contacts">
-        <a href="https://scholar.google.com/scholar?q=author%3A%22Mengchu+Zheng%22" aria-label="Find Mengchu Zheng’s papers on Google Scholar"><svg class="icon"><use href="#scholar"/></svg>Google Scholar</a>
+        <a href="https://scholar.google.com/citations?user=Y4WJKmcAAAAJ&amp;hl=en"><svg class="icon"><use href="#scholar"/></svg>Google Scholar</a>
         <a href="https://github.com/mengchuzheng"><svg class="icon"><use href="#git"/></svg>GitHub</a>
         <a href="https://www.linkedin.com/in/mengchu-z/"><svg class="icon"><use href="#linkedin"/></svg>LinkedIn</a>
         <a class="mail-link" aria-label="Email" href="mailto:mz666@stat.rutgers.edu"><svg class="icon"><use href="#mail"/></svg><span>Email</span></a>
@@ -87,12 +87,37 @@
     <h2 id="experience-title">Experience</h2>
     <div class="entry"><h3>Education</h3><div><h4><a href="https://statistics.rutgers.edu/">Rutgers University</a></h4><p>Ph.D. Candidate in Statistics</p>
       <h4>The Chinese University of Hong Kong, Shenzhen</h4><p>Master’s in Data Science · 2023</p></div></div>
-    <div class="entry"><h3>Software</h3><div><h4><a href="https://cran.r-project.org/package=TSCI">TSCI for R</a></h4><p>Co-author of an R package for causal inference with potentially invalid instruments.</p></div></div>
+    <div class="entry"><h3>Research positions</h3><div>
+      <h4>Visiting Researcher · Zhejiang University</h4>
+      <p>Center for Data Science · June–July 2025</p>
+      <h4>Research Assistant · Rutgers University</h4>
+      <p>Department of Statistics · Fall 2023–Fall 2025 (five terms)</p>
+    </div></div>
+    <div class="entry"><h3>Software</h3><div>
+      <h4><a href="https://cran.r-project.org/package=TSCI">TSCI for R</a></h4>
+      <p>Co-author of an R package for causal inference with potentially invalid instruments.</p>
+    </div></div>
     <div class="entry"><h3>Selected talks</h3><div>
-      <h4><a href="https://ww2.amstat.org/meetings/jsm/2026/onlineprogram/abstract.cfm?sid=7078&amp;tid=8308">Perturbed Double Machine Learning</a></h4>
-      <p>Joint Statistical Meetings · Boston, MA · August 2026</p>
-      <h4><a href="https://ww2.amstat.org/meetings/jsm/2025/onlineprogram/abstract.cfm?sid=2895&amp;tid=3507">Robust Inference in Mendelian Randomization with Invalid IVs</a></h4>
-      <p>Joint Statistical Meetings · Nashville, TN · August 2025</p>
+      <h4><a href="#perturbed-dml" aria-haspopup="dialog">Perturbed Double Machine Learning</a></h4>
+      <p><a href="https://ww2.amstat.org/meetings/jsm/2026/onlineprogram/abstract.cfm?sid=7078&amp;tid=8308">Joint Statistical Meetings</a> · Boston, MA · August 2026</p>
+      <p><a href="https://cds.zju.edu.cn/a/hyyg/3736.html">Frontiers of Data Science</a> · Hangzhou, China · May 2026 <strong class="invited">Invited</strong></p>
+      <p><a href="https://sci-info.org/2026-meeting-2/">American Causal Inference Conference</a> · Salt Lake City, UT · May 2026</p>
+    </div></div>
+    <div class="entry"><h3>Teaching</h3><div>
+      <h4>Teaching Assistant · Rutgers University</h4>
+      <details class="courses">
+        <summary>Five courses · Fall 2023–Fall 2025</summary>
+        <ul>
+          <li><span>FSRM/MSDS 581 · Probability and Statistical Inference</span> <span>Fall 2025</span></li>
+          <li><span>FSRM 588 · Financial Data Mining</span> <span>Spring 2025</span></li>
+          <li><span>STAT 593 · Theory of Statistics</span> <span>Fall 2024</span></li>
+          <li><span>STAT 401 · Basic Statistics for Research</span> <span>Spring 2024</span></li>
+          <li><span>STAT 285 · Introduction to Statistics for Business</span> <span>Fall 2023</span></li>
+        </ul>
+      </details>
+    </div></div>
+    <div class="entry"><h3>Journal reviewing</h3><div class="journals">
+      <p><i>Proceedings of the National Academy of Sciences</i> (PNAS)</p>
     </div></div>
   </section>
 </main>
@@ -123,26 +148,6 @@
     <p>Suppose we want to estimate how education affects earnings. A variable that changes schooling can help us estimate this effect. But if it also affects earnings through another channel, the usual instrumental variable estimate can be misleading.</p>
     <figure><img src="assets/curvature.svg" width="506" height="298" alt="A nonlinear treatment response next to a dashed straight line."><figcaption>Method illustration. A curved treatment response contains variation that a linear violation cannot explain. The points are illustrative.</figcaption></figure>
     <p>Two-stage curvature identification uses machine learning to estimate the treatment response. When that response has a component outside the assumed class of violations, we can use it to identify the causal effect. A bias correction accounts for the complexity of the fitted model.</p>
-  </div>
-</dialog>
-<dialog id="cv" aria-labelledby="cv-name">
-  <div class="sheet">
-    <button class="close" type="button" aria-label="Close CV" autofocus><svg class="icon"><use href="#close"/></svg></button>
-    <p class="venue">Short curriculum vitae</p>
-    <h2 id="cv-name">Mengchu Zheng</h2>
-    <p><a href="mailto:mz666@stat.rutgers.edu">mz666@stat.rutgers.edu</a> · <a href="https://scholar.google.com/scholar?q=author%3A%22Mengchu+Zheng%22">Google Scholar</a> · <a href="https://github.com/mengchuzheng">GitHub</a> · <a href="https://www.linkedin.com/in/mengchu-z/">LinkedIn</a></p>
-    <h3>Education</h3>
-    <p><strong>Rutgers University</strong><br>Ph.D. Candidate in Statistics<br>Co-advisors: <a href="https://zijguo.github.io/">Zijian Guo</a> and <a href="https://www.matteobonvini.com/">Matteo Bonvini</a></p>
-    <p><strong>The Chinese University of Hong Kong, Shenzhen</strong><br>Master’s in Data Science · 2023</p>
-    <h3>Research interests</h3><p>Causal inference, statistical machine learning, nonregular inference and instrumental variables.</p>
-    <h3>Publication</h3>
-    <p>Zijian Guo, <strong>Mengchu Zheng</strong> and Peter Bühlmann. <a href="https://jmlr.org/papers/v27/24-0515.html">Robustness Against Weak or Invalid Instruments: Exploring Nonlinear Treatment Models with Machine Learning.</a> <em>Journal of Machine Learning Research</em> 27(198), 1–67, 2026.</p>
-    <h3>Preprint</h3>
-    <p><strong>Mengchu Zheng</strong>, Matteo Bonvini and Zijian Guo. <a href="https://arxiv.org/abs/2511.01222">Perturbed Double Machine Learning: Nonstandard Inference Beyond the Parametric Length.</a> arXiv 2511.01222, revised February 2026.</p>
-    <h3>Software</h3><p>Co-author, <a href="https://cran.r-project.org/package=TSCI">TSCI</a> for R. Tools for causal inference with possibly invalid instrumental variables.</p>
-    <h3>Selected talks</h3>
-    <p>Joint Statistical Meetings, Boston, 2026 · Perturbed Double Machine Learning</p>
-    <p>Joint Statistical Meetings, Nashville, 2025 · Robust Inference in Mendelian Randomization with Invalid IVs</p>
   </div>
 </dialog>
 <script src="main.js"></script>

@@ -1,4 +1,4 @@
-// Keep sections on one page. Paper and CV links are shareable URL fragments.
+// Keep sections on one page. Paper links are shareable URL fragments.
 const panels = [...document.querySelectorAll("dialog")];
 const sectionLinks = [...document.querySelectorAll("nav a:not(.cv)")];
 const sections = sectionLinks.map(link => document.querySelector(link.hash));
@@ -34,7 +34,7 @@ function dismissPanel() {
     syncPanel();
   } else if (history.state?.openedHere) history.back();
   else {
-    const target = location.hash === "#cv" ? "#about" : "#research";
+    const target = "#research";
     try {
       history.replaceState(null, "", target);
     } catch {
@@ -63,6 +63,7 @@ for (const panel of panels) {
   panel.addEventListener("click", event => { if (event.target === panel) dismissPanel(); });
   panel.addEventListener("cancel", event => {event.preventDefault(); dismissPanel();});
 }
+document.querySelector(".courses").addEventListener("toggle", updateSection);
 window.addEventListener("scroll", updateSection, {passive:true});
 window.addEventListener("resize", updateSection);
 window.addEventListener("hashchange", syncPanel);
