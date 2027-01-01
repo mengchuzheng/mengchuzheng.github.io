@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Mengchu Zheng, Ph.D. student in Statistics at Rutgers University. Research on causal inference, machine learning, and statistical uncertainty.">
+  <meta name="description" content="Mengchu Zheng, Ph.D. Candidate in Statistics at Rutgers University. Research on causal inference, machine learning, and statistical uncertainty.">
   <meta name="theme-color" content="#faf9f6">
   <title>Mengchu Zheng · Statistics</title>
   <link rel="stylesheet" href="style.css">
@@ -12,6 +12,7 @@
 <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
   <symbol id="doc" viewBox="0 0 24 24"><path d="M5 2.5h9l5 5v14H5zM14 3v5h5M8.5 12h7M8.5 16h5.5"/></symbol>
   <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+  <symbol id="linkedin" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="2.5" fill="currentColor" stroke="none"/><g fill="#fcfbf8" stroke="none"><circle cx="7.1" cy="7.1" r="1.55"/><path d="M5.75 10h2.7v8.4h-2.7zM10.3 10h2.6v1.12h.04c.39-.76 1.33-1.38 2.63-1.38 2.72 0 3.29 1.76 3.29 4.09v4.57h-2.69v-4.04c0-1.02-.04-2.31-1.53-2.31s-1.64 1.06-1.64 2.23v4.12h-2.7z"/></g></symbol>
   <symbol id="git" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .8a11.5 11.5 0 0 0-3.63 22.4c.57.1.78-.25.78-.56v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.34-1.27-1.7-1.27-1.7-1.04-.7.08-.69.08-.69 1.15.08 1.76 1.18 1.76 1.18 1.02 1.76 2.69 1.25 3.35.96.11-.75.4-1.25.73-1.54-2.55-.28-5.24-1.27-5.24-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.16 1.18a11 11 0 0 1 5.75 0c2.19-1.49 3.16-1.18 3.16-1.18.62 1.59.23 2.76.11 3.05a4.48 4.48 0 0 1 1.18 3.09c0 4.43-2.69 5.4-5.25 5.69.42.35.78 1.05.78 2.13v3.18c0 .31.21.67.79.56A11.5 11.5 0 0 0 12 .8Z"/></symbol>
   <symbol id="scholar" viewBox="0 0 24 24"><path d="M1 9 12 3l11 6-11 6zM5 11.4v5.9q7 6 14 0v-5.9M22 10v7"/></symbol>
   <symbol id="code" viewBox="0 0 24 24"><path d="m7 6-6 6 6 6m10-12 6 6-6 6M14 4l-4 16"/></symbol>
@@ -33,12 +34,14 @@
   <section id="about" aria-labelledby="name">
     <div class="intro">
       <h1 id="name">Mengchu Zheng</h1>
-      <p class="role">Ph.D. Student in Statistics <span>·</span> <a href="https://statistics.rutgers.edu/">Rutgers University</a></p>
+      <p class="role">Ph.D. Candidate in Statistics <span>·</span> <a href="https://statistics.rutgers.edu/">Rutgers University</a></p>
+      <p class="advisors">Co-advisors: <a href="https://zijguo.github.io/">Zijian Guo</a> and <a href="https://www.matteobonvini.com/">Matteo Bonvini</a></p>
       <p class="bio">I develop methods for causal inference with machine learning. I study how to estimate treatment effects from observational data and quantify uncertainty when predictions are imperfect or key assumptions may fail.</p>
       <div class="contacts">
-        <a href="mailto:mz666@stat.rutgers.edu"><svg class="icon"><use href="#mail"/></svg>Email</a>
-        <a href="https://github.com/mengchuzheng"><svg class="icon"><use href="#git"/></svg>GitHub</a>
         <a href="https://scholar.google.com/scholar?q=author%3A%22Mengchu+Zheng%22" aria-label="Find Mengchu Zheng’s papers on Google Scholar"><svg class="icon"><use href="#scholar"/></svg>Google Scholar</a>
+        <a href="https://github.com/mengchuzheng"><svg class="icon"><use href="#git"/></svg>GitHub</a>
+        <a href="https://www.linkedin.com/in/mengchu-z/"><svg class="icon"><use href="#linkedin"/></svg>LinkedIn</a>
+        <a class="mail-link" aria-label="Email" href="mailto:mz666@stat.rutgers.edu"><svg class="icon"><use href="#mail"/></svg><span>Email</span></a>
       </div>
     </div>
     <div class="portrait">
@@ -50,12 +53,12 @@
   <section id="research" aria-labelledby="research-title">
     <h2 id="research-title">Research</h2>
     <article class="paper" aria-labelledby="dml-title">
-      <a href="#perturbed-dml" class="thumbnail" aria-label="Explore Perturbed Double Machine Learning" aria-haspopup="dialog"><img src="assets/intervals.svg" width="506" height="298" alt="Schematic of perturbed estimates and their confidence intervals"></a>
+      <a href="#perturbed-dml" class="thumbnail" aria-label="Explore Perturbed Double Machine Learning" aria-haspopup="dialog"><img src="assets/rates.svg" width="540" height="318" alt="Nuisance errors shrinking more slowly and more quickly than the usual quarter-rate benchmark"></a>
       <div>
         <p class="venue">Preprint <span>·</span> Updated February 2026</p>
         <h3 id="dml-title"><a href="#perturbed-dml" aria-haspopup="dialog">Perturbed Double Machine Learning: Nonstandard Inference Beyond the Parametric Length</a></h3>
         <p class="authors"><strong>Mengchu Zheng</strong>, Matteo Bonvini, Zijian Guo</p>
-        <p class="summary">When prediction models learn slowly, standard confidence intervals can be too narrow. We show how perturbing the models can improve coverage.</p>
+        <p class="summary">A common assumption in double machine learning is that nuisance errors shrink faster than <span class="math"><i>n</i><sup>−1/4</sup></span>. We construct valid confidence intervals even when they shrink more slowly.</p>
         <div class="resources">
           <a href="https://arxiv.org/pdf/2511.01222"><svg class="icon"><use href="#doc"/></svg>PDF</a>
           <a href="https://github.com/mengchuzheng/DML-nonregular-inference"><svg class="icon"><use href="#code"/></svg>Code</a>
@@ -82,7 +85,8 @@
 
   <section id="experience" aria-labelledby="experience-title">
     <h2 id="experience-title">Experience</h2>
-    <div class="entry"><h3>Education</h3><div><h4><a href="https://statistics.rutgers.edu/">Rutgers University</a></h4><p>Ph.D. student, Department of Statistics</p></div></div>
+    <div class="entry"><h3>Education</h3><div><h4><a href="https://statistics.rutgers.edu/">Rutgers University</a></h4><p>Ph.D. Candidate in Statistics</p>
+      <h4>The Chinese University of Hong Kong, Shenzhen</h4><p>Master’s in Data Science · 2023</p></div></div>
     <div class="entry"><h3>Software</h3><div><h4><a href="https://cran.r-project.org/package=TSCI">TSCI for R</a></h4><p>Co-author of an R package for causal inference with potentially invalid instruments.</p></div></div>
     <div class="entry"><h3>Selected talks</h3><div>
       <h4><a href="https://ww2.amstat.org/meetings/jsm/2026/onlineprogram/abstract.cfm?sid=7078&amp;tid=8308">Perturbed Double Machine Learning</a></h4>
@@ -101,10 +105,11 @@
     <h2 id="dml-detail">Perturbed Double Machine Learning: Nonstandard Inference Beyond the Parametric Length</h2>
     <p class="authors"><strong>Mengchu Zheng</strong>, Matteo Bonvini, Zijian Guo</p>
     <div class="resources"><a href="https://arxiv.org/abs/2511.01222">arXiv</a><a href="https://arxiv.org/pdf/2511.01222">PDF</a><a href="https://github.com/mengchuzheng/DML-nonregular-inference">Replication code</a></div>
-    <h3>When is a confidence interval too narrow?</h3>
-    <p>Double machine learning uses predictions from auxiliary models to estimate a quantity of interest, such as a treatment effect. When those predictions improve too slowly with sample size, the usual confidence interval can miss the true value more often than its stated coverage suggests.</p>
-    <figure><img src="assets/intervals.svg" width="506" height="298" alt="Rows of perturbed confidence intervals with retained intervals shown in blue."><figcaption>Method illustration. Each row represents one fit. The shaded band determines which estimates to keep. The bottom bar shows the union of the retained intervals in this example.</figcaption></figure>
-    <p>We introduce randomness while fitting the auxiliary models. Each fit gives an estimate and an interval. We discard estimates too far from the original estimate and take the union of the remaining intervals. We establish coverage guarantees for Lasso learners under conditions that allow slower convergence than standard double machine learning requires.</p>
+    <h3>What if prediction errors shrink more slowly than <span class="math"><i>n</i><sup>−1/4</sup></span>?</h3>
+    <p>To estimate a treatment effect, double machine learning (DML) first fits auxiliary models, for example to predict outcomes and treatment assignment. A common sufficient condition is that each model’s estimation error shrinks faster than <span class="math"><i>n</i><sup>−1/4</sup></span> as the sample size <i>n</i> grows. If these errors decay too slowly, the remaining bias can make standard intervals miss the true effect too often.</p>
+    <figure><img src="assets/rates.svg" width="540" height="318" alt="Teal shows a slower decrease in nuisance error than the dashed quarter-rate curve. Blue shows a faster decrease."><figcaption>Illustrative convergence rates. Nuisance errors shrink faster than the dashed <span class="math"><i>n</i><sup>−1/4</sup></span> benchmark in blue and more slowly in teal. Perturbed DML allows for the slower rates under the conditions in the paper.</figcaption></figure>
+    <p>We perturb the auxiliary model fits and construct an interval from each fit. We discard estimates too far from the original DML estimate and take the union of the remaining intervals.</p>
+    <p>For high-dimensional linear models fitted with the Lasso, we prove that this approach can retain nominal coverage even when the DML estimator converges more slowly than <span class="math"><i>n</i><sup>−1/2</sup></span>. The intervals can be wider to account for the additional uncertainty.</p>
   </div>
 </dialog>
 <dialog id="tsci" aria-labelledby="tsci-detail">
@@ -125,7 +130,10 @@
     <button class="close" type="button" aria-label="Close CV" autofocus><svg class="icon"><use href="#close"/></svg></button>
     <p class="venue">Short curriculum vitae</p>
     <h2 id="cv-name">Mengchu Zheng</h2>
-    <p>Ph.D. student in Statistics, Rutgers University<br><a href="mailto:mz666@stat.rutgers.edu">mz666@stat.rutgers.edu</a> · <a href="https://github.com/mengchuzheng">GitHub</a></p>
+    <p><a href="mailto:mz666@stat.rutgers.edu">mz666@stat.rutgers.edu</a> · <a href="https://scholar.google.com/scholar?q=author%3A%22Mengchu+Zheng%22">Google Scholar</a> · <a href="https://github.com/mengchuzheng">GitHub</a> · <a href="https://www.linkedin.com/in/mengchu-z/">LinkedIn</a></p>
+    <h3>Education</h3>
+    <p><strong>Rutgers University</strong><br>Ph.D. Candidate in Statistics<br>Co-advisors: <a href="https://zijguo.github.io/">Zijian Guo</a> and <a href="https://www.matteobonvini.com/">Matteo Bonvini</a></p>
+    <p><strong>The Chinese University of Hong Kong, Shenzhen</strong><br>Master’s in Data Science · 2023</p>
     <h3>Research interests</h3><p>Causal inference, statistical machine learning, nonregular inference and instrumental variables.</p>
     <h3>Publication</h3>
     <p>Zijian Guo, <strong>Mengchu Zheng</strong> and Peter Bühlmann. <a href="https://jmlr.org/papers/v27/24-0515.html">Robustness Against Weak or Invalid Instruments: Exploring Nonlinear Treatment Models with Machine Learning.</a> <em>Journal of Machine Learning Research</em> 27(198), 1–67, 2026.</p>

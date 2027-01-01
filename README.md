@@ -1,14 +1,16 @@
 # mengchuzheng.github.io
 
-[整页预览](#overview) · [首页](#about) · [研究](#research) · [经历](#experience) · [交互预览](#interactive)
+[电脑和手机预览](#overview) · [首页](#about) · [研究](#research) · [经历](#experience) · [交互预览](#interactive)
 
 ## Overview
 
-下面是网站草稿的整页截图。往下滚动可查看清晰大图，展开论文标题可阅读详情。点击[交互预览](#interactive)了解如何在 GitHub 里试用完整网站。
+下面是电脑与手机的排版预览。往下滚动可查看各部分大图，展开论文标题可阅读详情。点击[交互预览](#interactive)了解如何在 GitHub 里试用完整网站。
 
-![Mengchu Zheng 的个人主页，从 About 到 Research 和 Experience](.github/preview/overview.jpg)
+![Mengchu Zheng 的个人主页，桌面和手机对照](.github/preview/overview.jpg)
 
 ## About
+
+[Google Scholar](https://scholar.google.com/scholar?q=author%3A%22Mengchu+Zheng%22) · [GitHub](https://github.com/mengchuzheng) · [LinkedIn](https://www.linkedin.com/in/mengchu-z/) · [Email](mailto:mz666@stat.rutgers.edu)
 
 ![桌面端首屏，有右上角导航、头像、简介和联系方式](.github/preview/about.jpg)
 
@@ -19,9 +21,11 @@
 <details>
 <summary>Perturbed Double Machine Learning · Preprint</summary>
 
-**When is a confidence interval too narrow?**
+**What if nuisance estimation errors shrink more slowly than $n^{-1/4}$?**
 
-Double machine learning uses predictions from auxiliary models to estimate a quantity of interest, such as a treatment effect. When those predictions improve too slowly with sample size, the usual confidence interval can miss the true value more often than its stated coverage suggests.
+![Illustrative nuisance rates compared with the quarter-rate benchmark](assets/rates.svg)
+
+Double machine learning often relies on a sufficient condition that each auxiliary model’s estimation error shrinks faster than $n^{-1/4}$. Perturbed DML can give valid confidence intervals even when the errors shrink more slowly.
 
 We perturb the auxiliary models, filter the resulting estimates and take the union of the retained intervals. The paper establishes coverage guarantees for Lasso learners under conditions that allow slower convergence than standard double machine learning requires.
 
