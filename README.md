@@ -52,7 +52,7 @@ Revisiting a classic study of education and earnings, we estimate that an additi
 
 ![After subtracting each linear trend, the outcome gaps are half the treatment gaps. At the center, the ratio is 2 divided by 4, giving a causal effect of 0.5.](assets/curvature.svg)
 
-**A linear direct effect can tilt a curve, but it cannot bend it.** By learning how the instrument predicts treatment and examining how much of that curvature carries over to the outcome, we can recover the causal effect even when the instrument is invalid.
+A linear direct effect can tilt a curve, but it cannot bend it. By learning how the instrument predicts treatment and examining how much of that curvature carries over to the outcome, we can recover the causal effect even when the instrument is invalid.
 
 [Journal](https://jmlr.org/papers/v27/24-0515.html) · [PDF](https://jmlr.org/papers/volume27/24-0515/24-0515.pdf) · [Replication code](https://github.com/zijguo/TSCI-Replication) · [R package](https://cran.r-project.org/package=TSCI)
 
