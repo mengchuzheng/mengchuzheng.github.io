@@ -48,7 +48,7 @@ Two-stage curvature identification uses machine learning to estimate the treatme
 
 ## Experience
 
-[在 GitHub 里查看两页学术 CV](assets/Mengchu-Zheng-CV.pdf)
+[在 GitHub 里查看两页学术 CV](assets/Mengchu-Zheng-CV.pdf) · [TSCI for R（CRAN）](https://cran.r-project.org/package=TSCI)
 
 ![教育背景、研究职位、R 软件包、会议报告、教学与审稿经历](.github/preview/experience.jpg)
 

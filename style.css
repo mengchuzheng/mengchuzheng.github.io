@@ -36,8 +36,9 @@ nav a[aria-current]::after{content:"";position:absolute;left:0;right:0;bottom:-5
 h1{font-size:clamp(3.3rem,5.25vw,4.82rem);letter-spacing:-.055em;line-height:1.07}
 .role{font-size:clamp(1.1rem,1.6vw,1.32rem);margin-top:12px;letter-spacing:-.02em;color:var(--teal)}
 .advisors{margin-top:6px;font-size:1.04rem;color:var(--copy)}
-.advisors a{color:var(--teal);text-decoration:underline;text-decoration-color:#a2c3bc;text-underline-offset:3px}
-.advisors a:hover{color:var(--accent);text-decoration-color:currentColor}
+.advisors a,.package-link{color:var(--teal);text-decoration:underline;text-decoration-color:#a2c3bc;text-underline-offset:3px}
+.advisors a:hover,.package-link:hover{color:var(--accent);text-decoration-color:currentColor}
+.package-link .icon{width:.88em;height:.88em;margin-left:.18em;vertical-align:-.05em}
 .math{font-family:Georgia,serif;white-space:nowrap;font-size:1.09em}
 .math sup{font-size:.74em;line-height:0}
 .role span,.venue span{padding-inline:.17em}
@@ -45,6 +46,7 @@ h1{font-size:clamp(3.3rem,5.25vw,4.82rem);letter-spacing:-.055em;line-height:1.0
 .contacts{gap:23px;flex-wrap:wrap}
 .contacts a,.resources a{gap:.48em;font-size:.96rem;font-weight:700}
 .contacts .icon{width:1.22em;height:1.22em}
+.email-address{display:none}
 .portrait{position:relative;isolation:isolate;display:grid;place-items:center}
 .headshot{width:min(21vw,295px);aspect-ratio:.95;object-fit:cover;object-position:center 42%;border-radius:48% 48% 9px 9px/44% 44% 9px 9px}
 .contours{position:absolute;z-index:-1;width:124%;max-width:calc(100% + 11vw);left:49%;top:49%;transform:translate(-50%,-50%)}
@@ -66,6 +68,8 @@ h2{font-size:clamp(2.2rem,3.12vw,2.8rem);line-height:1.12}
 .entry h3{font-size:1.46rem;color:var(--teal)}
 .entry h4{font-size:1.125rem;line-height:1.4}
 .entry p{color:var(--sub);margin-top:.3em}
+.talks p:first-child{margin-top:0}
+.talks a{color:var(--ink);font-weight:700}
 .entry h4:not(:first-child){margin-top:1.25em}
 footer{margin-top:24px;border-top:1px solid #bbc6c4;padding-block:30px 38px;color:var(--teal);font-size:.94rem}
 html:has(dialog[open]){overflow:hidden}
@@ -81,7 +85,7 @@ dialog::backdrop{background:#10273888;backdrop-filter:blur(4px)}
 .sheet img{border-radius:9px}
 .sheet figcaption{font-size:.9rem;color:var(--sub);margin-top:.55rem}
 .journals p{margin:0;color:var(--ink)}
-.invited{margin-left:.4em;font-size:.85em;letter-spacing:.02em;color:var(--accent)}
+.invited{margin-left:.4em;font-size:.85em;letter-spacing:.02em;color:#486e69}
 .courses{margin-top:.3em;color:var(--sub)}
 .courses summary{color:var(--teal);cursor:pointer;width:fit-content}
 .courses summary:hover{color:var(--accent);text-decoration:underline;text-underline-offset:.24em}
@@ -97,9 +101,7 @@ dialog::backdrop{background:#10273888;backdrop-filter:blur(4px)}
   .headshot{width:25vw}
   .contours{width:120%}
   .advisors{font-size:.97rem}
-  .contacts{gap:14px}
-  .mail-link span{display:none}
-  .contacts a.mail-link{padding:7px 2px}
+  .contacts{gap:6px 14px}
   .contacts a{font-size:.9rem}
   .paper,.entry{grid-template-columns:32% 1fr;gap:26px}
 }
@@ -139,11 +141,11 @@ dialog::backdrop{background:#10273888;backdrop-filter:blur(4px)}
   .sheet{font-size:1rem}
   dialog{max-height:92dvh}
 }
-@media(min-width:490px) and (max-width:730px){.mail-link span{display:inline}}
-@media(max-width:440px){
-  .contacts{gap:8px;justify-content:space-between}
-  .contacts a{gap:.33em}
+@media(max-width:489px){
+  .contacts{gap:4px clamp(10px,4vw,18px)}
+  .contacts a{gap:.33em;min-height:32px}
   .contacts .icon{height:1.1em;width:1.1em}
+  .email-address{display:inline;font-weight:400;color:var(--teal);margin-left:.2em;overflow-wrap:anywhere}
 }
 @media(max-width:400px){
   .wrap{width:91vw}
@@ -152,13 +154,11 @@ dialog::backdrop{background:#10273888;backdrop-filter:blur(4px)}
   .cv{padding:3px 6px}
   h1{font-size:8vw}
   .role{font-size:.86rem}
-  .contacts{gap:8px}
   .advisors{font-size:.935rem}
   .contacts a{font-size:.865rem}
 }
 @media(max-width:360px){
-  .contacts{gap:8px}
-  .contacts a:not(.mail-link) .icon{display:none}
+  .contacts{column-gap:3vw}
   .advisors{font-size:.87rem}
   nav{gap:9px}
   .contacts .icon{height:1em;width:1em}
