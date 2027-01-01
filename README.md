@@ -38,11 +38,17 @@ We show that this approach can provide valid inference even when the underlying 
 <details>
 <summary>Robustness Against Weak or Invalid Instruments · JMLR</summary>
 
-**What can curvature tell us?**
+**How much does an additional year of schooling increase earnings?**
 
-Suppose we want to estimate how education affects earnings. A variable that changes schooling can help us estimate this effect. But if it also affects earnings through another channel, the usual instrumental variable estimate can be misleading.
+Economists have long used proximity to a college to help answer this question, since living near a college may encourage people to pursue more education. But what if it also provides better access to job opportunities?
 
-Two-stage curvature identification uses machine learning to estimate the treatment response. When that response has a component outside the assumed class of violations, we can use it to identify the causal effect.
+This illustrates a fundamental challenge in causal inference: the very variables we rely on to identify causal effects may themselves violate the assumptions needed for reliable inference.
+
+We propose Two-Stage Curvature Identification (TSCI), which uses machine learning to uncover nonlinear relationships between instruments and treatment that conventional methods may overlook. We show that even when all available instruments are invalid, reliable causal inference is still possible if these relationships are sufficiently strong and distinct from the ways in which the instruments violate the underlying assumptions.
+
+Revisiting a classic study of education and earnings, we estimate that an additional year of schooling increases wages by approximately 6%.
+
+![A nonlinear treatment response next to a dashed straight line.](assets/curvature.svg)
 
 [Journal](https://jmlr.org/papers/v27/24-0515.html) · [PDF](https://jmlr.org/papers/volume27/24-0515/24-0515.pdf) · [Replication code](https://github.com/zijguo/TSCI-Replication) · [R package](https://cran.r-project.org/package=TSCI)
 
