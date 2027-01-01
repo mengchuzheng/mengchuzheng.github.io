@@ -38,7 +38,6 @@ h1{font-size:clamp(3.3rem,5.25vw,4.82rem);letter-spacing:-.055em;line-height:1.0
 .advisors{margin-top:6px;font-size:1.04rem;color:var(--copy)}
 .advisors a,.package-link{color:var(--teal);text-decoration:underline;text-decoration-color:#a2c3bc;text-underline-offset:3px}
 .advisors a:hover,.package-link:hover{color:var(--accent);text-decoration-color:currentColor}
-.package-link .icon{width:.88em;height:.88em;margin-left:.18em;vertical-align:-.05em}
 .math{font-family:Georgia,serif;white-space:nowrap;font-size:1.09em}
 .math sup{font-size:.74em;line-height:0}
 .role span,.venue span{padding-inline:.17em}
