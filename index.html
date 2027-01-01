@@ -129,11 +129,11 @@
     <h2 id="dml-detail">Perturbed Double Machine Learning: Nonstandard Inference Beyond the Parametric Length</h2>
     <p class="authors"><strong>Mengchu Zheng</strong>, Matteo Bonvini, Zijian Guo</p>
     <div class="resources"><a href="https://arxiv.org/abs/2511.01222">arXiv</a><a href="https://arxiv.org/pdf/2511.01222">PDF</a><a href="https://github.com/mengchuzheng/DML-nonregular-inference">Replication code</a></div>
-    <h3>What if prediction errors shrink more slowly than <span class="math"><i>n</i><sup>−1/4</sup></span>?</h3>
-    <p>To estimate a treatment effect, double machine learning (DML) first fits auxiliary models, for example to predict outcomes and treatment assignment. A common sufficient condition is that each model’s estimation error shrinks faster than <span class="math"><i>n</i><sup>−1/4</sup></span> as the sample size <i>n</i> grows. If these errors decay too slowly, the remaining bias can make standard intervals miss the true effect too often.</p>
+    <h3>How reliable are confidence intervals for treatment effects when we use machine learning to adjust for confounding?</h3>
+    <p>Even as machine learning models become more accurate with more data, conventional confidence intervals can shrink faster than the bias these models introduce into the treatment effect estimate.</p>
+    <p>We propose Perturbed Double Machine Learning (DML), a method that repeatedly introduces random perturbations into the model-fitting process and combines the resulting confidence intervals after filtering out extreme estimates.</p>
+    <p>We show that this approach can provide valid inference even when the underlying models learn too slowly for conventional methods to work. We establish theoretical guarantees for high-dimensional linear models and demonstrate substantial improvements in coverage across a range of machine learning methods in simulations.</p>
     <figure><img src="assets/rates.svg" width="540" height="318" alt="Teal shows a slower decrease in nuisance error than the dashed quarter-rate curve. Blue shows a faster decrease."><figcaption>Illustrative convergence rates. Nuisance errors shrink faster than the dashed <span class="math"><i>n</i><sup>−1/4</sup></span> benchmark in blue and more slowly in teal. Perturbed DML allows for the slower rates under the conditions in the paper.</figcaption></figure>
-    <p>We perturb the auxiliary model fits and construct an interval from each fit. We discard estimates too far from the original DML estimate and take the union of the remaining intervals.</p>
-    <p>For high-dimensional linear models fitted with the Lasso, we prove that this approach can retain nominal coverage even when the DML estimator converges more slowly than <span class="math"><i>n</i><sup>−1/2</sup></span>. The intervals can be wider to account for the additional uncertainty.</p>
   </div>
 </dialog>
 <dialog id="tsci" aria-labelledby="tsci-detail">

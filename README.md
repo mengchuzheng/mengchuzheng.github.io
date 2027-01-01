@@ -21,13 +21,15 @@
 <details>
 <summary>Perturbed Double Machine Learning · Preprint</summary>
 
-**What if nuisance estimation errors shrink more slowly than $n^{-1/4}$?**
+**How reliable are confidence intervals for treatment effects when we use machine learning to adjust for confounding?**
+
+Even as machine learning models become more accurate with more data, conventional confidence intervals can shrink faster than the bias these models introduce into the treatment effect estimate.
+
+We propose Perturbed Double Machine Learning (DML), a method that repeatedly introduces random perturbations into the model-fitting process and combines the resulting confidence intervals after filtering out extreme estimates.
+
+We show that this approach can provide valid inference even when the underlying models learn too slowly for conventional methods to work. We establish theoretical guarantees for high-dimensional linear models and demonstrate substantial improvements in coverage across a range of machine learning methods in simulations.
 
 ![Illustrative nuisance rates compared with the quarter-rate benchmark](assets/rates.svg)
-
-Double machine learning often relies on a sufficient condition that each auxiliary model’s estimation error shrinks faster than $n^{-1/4}$. Perturbed DML can give valid confidence intervals even when the errors shrink more slowly.
-
-We perturb the auxiliary models, filter the resulting estimates and take the union of the retained intervals. The paper establishes coverage guarantees for Lasso learners under conditions that allow slower convergence than standard double machine learning requires.
 
 [arXiv](https://arxiv.org/abs/2511.01222) · [PDF](https://arxiv.org/pdf/2511.01222) · [Replication code](https://github.com/mengchuzheng/DML-nonregular-inference)
 
